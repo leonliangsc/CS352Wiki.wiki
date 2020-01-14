@@ -4,4 +4,6 @@
 - Collect symbol table 
 ## Synthesis
 - construct target program using symbol table and the intermediate information
+
+### A visual representation from Geeksforgeeks
 ![](https://media.geeksforgeeks.org/wp-content/uploads/compilerDesign.jpg)
