@@ -1,4 +1,3 @@
-Welcome to the CS352Wiki wiki!
 # What is language processor?
 - compiler/interpreter.
 - A compiler translates one source program into another target program, then the target program takes in input from user and generates an output.
